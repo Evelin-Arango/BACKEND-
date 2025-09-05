@@ -14,9 +14,8 @@ export class CarsController {
 
   @Get()
   findAll() {
-    return this
-      this.carsService
-      this.findAll()
+    return this.carsService.findAll()
+      
   }
 
   @Get(':id')
